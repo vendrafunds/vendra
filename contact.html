@@ -1,9 +1,61 @@
 <!doctype html>
 <html lang="en-NZ">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101225"><meta name="description" content="Contact Vendra to request funding, deposit funds, or apply to work with our Auckland team."><title>Contact Vendra — Let’s talk</title><link rel="icon" type="image/png" href="Vendra%20Fundraising%20logo.png"><link rel="stylesheet" href="styles.css"></head>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101225">
+  <meta name="description" content="Contact Vendra Funds or apply for flexible funding for your business or community organisation.">
+  <title>Contact Vendra Funds</title>
+  <link rel="icon" type="image/png" href="Vendra%20Fundraising%20logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="funding-form.css">
+</head>
 <body>
-<header class="site-header"><a class="brand" href="index.html" aria-label="Vendra home"><img src="vendralogo.png" alt="Vendra"><span class="brand-name">vendra<span>.</span></span></a><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="leadership.html">Leadership</a><a class="active" href="contact.html">Contact</a><a class="nav-cta" href="#enquiry">Get in touch <span>↗</span></a></nav></header>
-<main><section class="contact-hero"><div><p class="eyebrow"><span class="eyebrow-dot"></span> We’d love to hear from you</p><h1>Let’s start<br><span>something good.</span></h1><p>Request funding, ask about depositing funds, or apply to work with Vendra. Send us a note and we’ll be in touch.</p><a class="contact-email" href="mailto:vendrafunds@gmail.com">vendrafunds@gmail.com <span>↗</span></a><div class="contact-location"><span>✳</span><div><strong>Based in Auckland</strong><small>Working together for local opportunity.</small></div></div></div>
-<form class="contact-form" id="enquiry"><p class="eyebrow">Send an enquiry</p><h2>How can we help?</h2><label for="name">Your name <span>*</span></label><input id="name" name="name" autocomplete="name" required placeholder="Name"><label for="email">Email address <span>*</span></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><label for="topic">I’m getting in touch about <span>*</span></label><select id="topic" name="topic" required><option value="" disabled selected>Select an option</option><option>Requesting funds</option><option>Depositing / contributing funds</option><option>Applying to work for Vendra</option><option>Something else</option></select><label for="message">Tell us a little more <span>*</span></label><textarea id="message" name="message" rows="5" required placeholder="How can we help?"></textarea><button class="button button-primary form-submit" type="submit">Prepare email <span>↗</span></button><p class="form-hint">This form opens your email app with your message addressed to Vendra. No email will be sent until you review and send it.</p><p class="form-status" aria-live="polite"></p></form></section>
-<section class="contact-bottom"><p class="eyebrow">Building Communities. Creating Opportunities.</p><p>Want to know more about what we do? <a href="about.html">Learn about Vendra →</a></p></section></main>
-<footer class="site-footer"><a class="footer-brand" href="index.html"><img src="vendralogo.png" alt=""> vendra<span>.</span></a><p>Building Communities. Creating Opportunities.</p><div class="footer-links"><a href="about.html">About</a><a href="leadership.html">Leadership</a><a href="contact.html">Contact</a><a href="mailto:vendrafunds@gmail.com">Email us ↗</a></div><small>© 2026 Vendra · Auckland, New Zealand</small></footer><script src="script.js"></script></body></html>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Vendra home"><img src="vendralogo.png" alt="Vendra"><span class="brand-name">vendra<span>.</span></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="leadership.html">Leadership</a><a class="active" href="contact.html">Contact</a><a class="nav-cta" href="funding-application.html">Apply for funding</a></nav>
+  </header>
+  <main>
+    <section class="contact-hero">
+      <div>
+        <p class="eyebrow"><span class="eyebrow-dot"></span> We’d love to hear from you</p>
+        <h1>Let’s start<br><span>something good.</span></h1>
+        <p>Request funding, ask a question or tell us about the work you’re doing in your community. We’d love to hear from you.</p>
+        <p class="contact-details">Email <a href="mailto:vendrafunds@gmail.com">vendrafunds@gmail.com</a><br>Website <a href="https://vendrafunds.pntr.dev">vendrafunds.pntr.dev</a></p>
+        <div class="application-callout">
+          <p class="eyebrow">Ready to apply?</p>
+          <h2>Tell us what you’re building.</h2>
+          <p>Complete the official funding form, choose one funding tier, then open a pre-filled email to send your application to Vendra.</p>
+          <a class="button button-primary" href="funding-application.html">Start a funding application <span>→</span></a>
+        </div>
+      </div>
+      <form class="contact-form" id="enquiry">
+        <p class="eyebrow">Send an enquiry</p>
+        <h2>How can we help?</h2>
+        <label for="name">Your name <span>*</span></label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email address <span>*</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="topic">What’s this about? <span>*</span></label>
+        <select id="topic" name="topic" required>
+          <option value="">Choose a topic</option>
+          <option>Funding enquiry</option>
+          <option>Partnership</option>
+          <option>General question</option>
+          <option>Something else</option>
+        </select>
+        <label for="message">Your message <span>*</span></label>
+        <textarea id="message" name="message" required></textarea>
+        <button class="button button-primary form-submit" type="submit">Open email to Vendra <span>→</span></button>
+        <p class="form-hint">Your email app will open with your enquiry ready to review and send.</p>
+        <p class="form-status" aria-live="polite"></p>
+        <p class="apply-from-form">Applying for funding? <a href="funding-application.html">Complete the official application form →</a></p>
+      </form>
+    </section>
+    <section class="contact-bottom"><p class="eyebrow">Building Communities. Creating Opportunities.</p><p>Want to know more about what we do? <a href="about.html">Learn about Vendra →</a></p></section>
+  </main>
+  <footer class="site-footer"><a class="footer-brand" href="index.html"><img src="vendralogo.png" alt=""> vendra<span>.</span></a><p>Building Communities. Creating Opportunities.</p><div class="footer-links"><a href="about.html">About</a><a href="leadership.html">Leadership</a><a href="contact.html">Contact</a><a href="funding-application.html">Apply for funding</a></div><small>© Vendra Funds. All rights reserved.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
