@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const section = (title, lines) => `${title}\n${lines.join('\n')}`;
 
   form.addEventListener('submit', event => {
-    event.preventDefault();
+    event.preventEvent();
     if (!form.reportValidity()) {
       const invalid = form.querySelector(':invalid');
       if (invalid) invalid.focus();
@@ -34,7 +34,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (documents.includes('Other') && otherDocuments) {
       documents[documents.indexOf('Other')] = `Other: ${otherDocuments}`;
     }
-    const officeDecisions = data.getAll('officeDecision').map(String);
     const body = [
       'VENDRA FUNDS — FUNDING APPLICATION',
       'Please find the completed application below. I will attach the checked supporting documents before sending.',
@@ -87,15 +86,6 @@ document.addEventListener('DOMContentLoaded', () => {
         line(data, 'Date', 'declarationDate'),
         line(data, 'Signature (typed name)', 'signature'),
         `Declaration agreed: ${data.get('declarationAgreed') ? 'Yes' : 'No'}`
-      ]),
-      '',
-      section('SECTION 8: OFFICE USE ONLY (leave blank)', [
-        line(data, 'Date received', 'officeDateReceived'),
-        line(data, 'Received by', 'officeReceivedBy'),
-        line(data, 'Reviewed by', 'officeReviewedBy'),
-        line(data, 'Review date', 'officeReviewDate'),
-        `Decision: ${officeDecisions.length ? officeDecisions.join(', ') : 'Not provided'}`,
-        line(data, 'Notes', 'officeNotes')
       ]),
       '',
       'Vendra Funds | vendrafunds@gmail.com | vendrafunds.pntr.dev'
